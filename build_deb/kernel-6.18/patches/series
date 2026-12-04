@@ -22,6 +22,7 @@ uio/0014-uio-uio_pdrv_genirq-Add-parameter-error-in-case-not-.patch
 uio/0015-Fix-build-error-on-kernel-6.12.patch
 uio/0016-include-uapi-linux-renesas_uioctl.h-Fix-SPDX-part.patch
 uio/0017-arm64-dts-renesas-sparrow-hawk-Add-overlay-for-UIO-C.patch
+uio/0018-arm64-dts-renesas-sparrow-hawk-Add-overlay-to-extend-.patch
 
 0004-arm64-dts-renesas-sparrow-hawk-Add-pcie-ep-dtbo.patch
 0005-media-renesas-vin-Add-VIDIOC_ENUM_FRAMESIZES-for-med.patch
