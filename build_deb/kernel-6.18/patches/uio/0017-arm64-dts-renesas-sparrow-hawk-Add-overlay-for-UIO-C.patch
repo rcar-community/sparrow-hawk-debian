@@ -38,7 +38,7 @@ index 000000000000..76f063fa0228
 +	reserved-memory {
 +		#address-cells = <2>;
 +		#size-cells = <2>;
-+		range;
++		ranges;
 +
 +		/* global autoconfigured region for contiguous allocations */
 +		cma@60000000 {
