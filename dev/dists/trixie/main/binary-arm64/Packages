@@ -1,0 +1,330 @@
+Package: linux-headers-6.18-arm64-renesas
+Version: 6.18.64-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Depends: linux-headers-6.18.64-arm64-renesas
+Provides: sparrow-hawk-kernel
+Priority: optional
+Section: misc
+Filename: pool/main/l/linux-headers-6.18-arm64-renesas/linux-headers-6.18-arm64-renesas_6.18.64-1_all.deb
+Size: 764
+SHA256: f8d7ccdcd3c2d3319b216cdf3ad1adfbf518e8e21086fc59dfe95b45c18dc416
+SHA1: 4ffce9b3ac442ade1a47ae34c7328c95e741051f
+MD5sum: 40b82319d0d061077d544128d99b7217
+Description: Renesas kernel meta package for arm64
+
+Package: linux-headers-6.18.64-arm64-renesas
+Source: linux-upstream
+Version: 6.18.64-1
+Architecture: arm64
+Maintainer: runner <runner@20237ecef69c>
+Installed-Size: 53801
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.18.64-arm64-renesas_6.18.64-1_arm64.deb
+Size: 8913648
+SHA256: ad12017407974df3bae6123965fb2a612503495686b3646bee9dce056bf91cef
+SHA1: ee076ba13859b9fc4eb4f466f6c7a4d868376235
+MD5sum: ad1a4a55f9adbc667fb5554f7a608fbc
+Description: Linux kernel headers for 6.18.64-arm64-renesas on arm64
+ This package provides kernel header files for 6.18.64-arm64-renesas on arm64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-image-6.18-arm64-renesas
+Version: 6.18.64-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Depends: linux-image-6.18.64-arm64-renesas
+Provides: sparrow-hawk-kernel
+Priority: optional
+Section: misc
+Filename: pool/main/l/linux-image-6.18-arm64-renesas/linux-image-6.18-arm64-renesas_6.18.64-1_all.deb
+Size: 760
+SHA256: 5d7f72b3407fe187e60111d066258d6d0e09cbc4058472a2dfb15681c38cd789
+SHA1: e40fc2a70304a1c6bd75e8ca16bff6f523d260ff
+MD5sum: f7a31ad6f9df4559ec7833d037326c25
+Description: Renesas kernel meta package for arm64
+
+Package: linux-image-6.18.64-arm64-renesas
+Source: linux-upstream
+Version: 6.18.64-1
+Architecture: arm64
+Maintainer: runner <runner@20237ecef69c>
+Installed-Size: 19728
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.18.64-arm64-renesas_6.18.64-1_arm64.deb
+Size: 12177172
+SHA256: 30325a2c6208ac1eb33403b6678cd7d18b431294da64cd49444a0da059c1ebba
+SHA1: 701c68c03431b1435e62a04615773321f7e5170f
+MD5sum: 6ed3434df5757d6cb693e5a6ec86d5f2
+Description: Linux kernel, version 6.18.64-arm64-renesas
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.18.64-arm64-renesas.
+
+Package: linux-libc-dev
+Source: linux-upstream
+Version: 6.18.64-1
+Architecture: arm64
+Maintainer: runner <runner@20237ecef69c>
+Installed-Size: 7464
+Provides: linux-kernel-headers
+Multi-Arch: same
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: devel
+Filename: pool/main/l/linux-upstream/linux-libc-dev_6.18.64-1_arm64.deb
+Size: 1447468
+SHA256: 35af7ae5ed9a26976f61fea651ef2dbf5d956f09c300635a9b75a48366fdf5ec
+SHA1: 395cf7debcbd7bbbc0560a149ab90da6f85aee5e
+MD5sum: a222e404150fded07694c162d714d95d
+Description: Linux support headers for userspace development
+ This package provides userspaces headers from the Linux kernel.  These headers
+ are used by the installed headers for GNU glibc and other system libraries.
+
+Package: qos-dkms
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 78
+Depends: dkms
+Provides: qos-modules
+Homepage: https://github.com/renesas-rcar/qos_drv
+Priority: optional
+Section: misc
+Filename: pool/main/q/qos-dkms/qos-dkms_1.0.0-1_all.deb
+Size: 13992
+SHA256: 78f8500c4aa00cc9d23417a704cdbb85da18ed80d1541adbc79d67122512d9d7
+SHA1: 68c6f50bd1a2ef6f43349592f373eb782ea9b71b
+MD5sum: 82955b6f4738f9377cc65d7cc8026e03
+Description: qos driver for Sparrow Hawk kernel
+
+Package: qos-lib
+Version: 1.0.0-1+deb13
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 152
+Homepage: https://github.com/renesas-rcar/qos_lib
+Priority: optional
+Section: misc
+Filename: pool/main/q/qos-lib/qos-lib_1.0.0-1+deb13_all.deb
+Size: 7356
+SHA256: 5db6a213d610b20ccb4e033c8aef4c5d95c2c74a4344967aab4233e6617552f9
+SHA1: 711befa663d1e43b5e09a3f8c0a2e543aa3b823d
+MD5sum: e3abd45838878a30eaeb5093661f8fbb
+Description: qos-lib for Sparrow Hawk
+
+Package: sparrow-hawk-ai-sdk-support
+Version: 1.0.0-2
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 16
+Depends: libopencv-imgcodecs-dev, libopencv-videoio-dev, rpm2cpio, cpio
+Homepage: https://github.com/rcar-community/meta-sparrow-hawk
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-ai-sdk-support/sparrow-hawk-ai-sdk-support_1.0.0-2_all.deb
+Size: 4584
+SHA256: 84b7b272122d63ee0155f8b06de0530473090cda5409ca0ebedb2610ad9dd4af
+SHA1: ed647876d2a727a083750786ddd1a9a34c048b3d
+MD5sum: d46acb27cefd6e5d1356f5ebf242ded9
+Description: Helper scripts for HostPC-built AI SDK applications (HyCo/Reaction)
+ Sparrow Hawk Debian ships a newer OpenCV than the one HostPC-built AI
+ SDK applications (e.g. HyCo/Reaction) are typically linked against,
+ and some of those applications only run correctly as root.
+ .
+ This package pulls in OpenCV so it is available on the system, and
+ installs ai-sdk-support-helper, an operator-invoked helper script
+ to create shared library ABI compatibility symlinks (e.g. for OpenCV
+ or libcrypt), to unlock/configure the root account (including
+ enabling password-based root SSH login), to set up a non-root user
+ (realtime priority limit and TVM runtime lock file ownership) or
+ revert that setup, and to check for the uio devices those apps
+ require. None of these actions
+ are performed automatically.
+
+Package: sparrow-hawk-arm-trusted-firmware
+Version: 2.16.0-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 140
+Homepage: https://github.com/ARM-software/arm-trusted-firmware
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-arm-trusted-firmware/sparrow-hawk-arm-trusted-firmware_2.16.0-1_all.deb
+Size: 18672
+SHA256: 88b68df6f4c27675fb6dc03f998132bda680fdb9b320ed931630e4bd404e0ca2
+SHA1: 0bec9db62ac34dc2a6ca410d7c322f4103051cc1
+MD5sum: d3ae4a46e8f34cb5a8a45f1761b4467a
+Description: ARM Trusted Firmware (TF-A) BL31 for Sparrow Hawk
+
+Package: sparrow-hawk-bsp
+Version: 1.0.0-10
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 7
+Depends: linux-image-6.18-arm64-renesas, linux-headers-6.18-arm64-renesas, sparrow-hawk-ai-sdk-support, sparrow-hawk-arm-trusted-firmware, sparrow-hawk-kernel-module-cmemdrv, sparrow-hawk-libcamera, sparrow-hawk-misc-config, sparrow-hawk-mkfit, sparrow-hawk-pcie-fw, sparrow-hawk-udev, sparrow-hawk-utils, sparrow-hawk-watchdog-config, sparrow-hawk-u-boot
+Homepage: https://github.com/ARM-software/arm-trusted-firmware
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-bsp/sparrow-hawk-bsp_1.0.0-10_all.deb
+Size: 1328
+SHA256: 8ffb41febe7b47ea288b69e9ad9efa7877f4f68b4b5b7e5f07bb2fac579d0099
+SHA1: 8b43bd8e0035d88ecec9db05b6ed18f727f3717e
+MD5sum: a7a8f47d5734fb9ea01ae30037426594
+Description: Meta package for Sparrow Hawk
+
+Package: sparrow-hawk-kernel-module-cmemdrv
+Source: cmemdrv-dkms
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 53
+Depends: build-essential, dkms
+Provides: cmemdrv-modules
+Homepage: https://github.com/renesas-rcar/cmem
+Priority: optional
+Section: misc
+Filename: pool/main/c/cmemdrv-dkms/sparrow-hawk-kernel-module-cmemdrv_1.0.0-1_all.deb
+Size: 13220
+SHA256: 3f564e5668e29be51a78308d43260eb57aeac50db99dd31e2c81dd46eb385bd0
+SHA1: feeaa9336262efaa7082d4cd84f45f4cc2fd2059
+MD5sum: 730a1359da23b34cb15ba43dfcf02ec0
+Description: cmem driver for Sparrow Hawk kernel
+
+Package: sparrow-hawk-libcamera
+Version: 0.7.2-3+deb13
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 104879
+Depends: libdw1, libunwind8, libevent-dev, libdrm2, libtiff6
+Conflicts: gstreamer1.0-libcamera, libcamera-dev, libcamera-ipa, libcamera-tools, libcamera-v4l2, libcamera0.0.3, libcamera0.4, python3-libcamera
+Replaces: gstreamer1.0-libcamera, libcamera-dev, libcamera-ipa, libcamera-tools, libcamera-v4l2, libcamera0.0.3, libcamera0.4, python3-libcamera
+Provides: gstreamer1.0-libcamera, libcamera-dev, libcamera-ipa, libcamera-tools, libcamera-v4l2, libcamera0.0.3, libcamera0.4, python3-libcamera
+Homepage: https://git.libcamera.org/libcamera/libcamera.git
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-libcamera/sparrow-hawk-libcamera_0.7.2-3+deb13_all.deb
+Size: 23371504
+SHA256: 409271a3cb20c8989324c44b4e57a95825c604e7915686ebbfc6628984929670
+SHA1: 1bdc2ebe58e5adce47e647bb21dedbec411e5b65
+MD5sum: 878b91cf765207cf4b20100bdc8d4a6f
+Description: libcamera for Sparrow Hawk kernel
+
+Package: sparrow-hawk-misc-config
+Version: 1.0.0-2
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 20
+Homepage: https://github.com/rcar-community/meta-sparrow-hawk
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-misc-config/sparrow-hawk-misc-config_1.0.0-2_all.deb
+Size: 1748
+SHA256: 32892b1da9979721e6bf1c8edd2d11496c0d39216e1dd7968cae319272b233fe
+SHA1: e1f2ab9e269f596a339a6a29884aae027a85f38d
+MD5sum: 92748223c1a63f8fc130aad6ef2def3d
+Description: udev rules
+
+Package: sparrow-hawk-mkfit
+Version: 1.0.0-22
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 30
+Depends: initramfs-tools, busybox-static, binutils, u-boot-tools, device-tree-compiler, sparrow-hawk-kernel, sparrow-hawk-arm-trusted-firmware, sparrow-hawk-pcie-fw
+Homepage: https://github.com/ARM-software/arm-trusted-firmware
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-mkfit/sparrow-hawk-mkfit_1.0.0-22_all.deb
+Size: 4404
+SHA256: 7e588ddfab664bfa97784740c3dfb19f598391653ea72ba716cc0041fc7d02e7
+SHA1: e7bc5d39608dc61a7f6fea1749f9f9d3f7fc2214
+MD5sum: 2bea8edf5766fa420aed31d62fba4662
+Description: Postinst script for generating fitImage automatically
+
+Package: sparrow-hawk-pcie-fw
+Version: 1.0.0-2
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 45
+Homepage: https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-pcie-fw/sparrow-hawk-pcie-fw_1.0.0-2_all.deb
+Size: 12940
+SHA256: 59f6f107039a4f383dbde3475e7f578fa7dbe8307acc87aab389744883849aa3
+SHA1: f53c5e8c4481ad74ebf2b6bbce0ea73bc230d9b5
+MD5sum: 0bc9fe42afc465f548b9b3466e4e5665
+Description: PCIe Controller firmware for Sparrow Hawk
+
+Package: sparrow-hawk-u-boot
+Version: 2026.10-2
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 2371
+Homepage: https://github.com/ARM-software/arm-trusted-firmware
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-u-boot/sparrow-hawk-u-boot_2026.10-2_all.deb
+Size: 351832
+SHA256: c13ba65d20b108c441ca8ab67d1481f9e21f092fe8fbd71ef5f8c988a5126219
+SHA1: 4097c2c5dc06960039abf3bd1cddc7fdcf0dbb11
+MD5sum: 74e8f9ff7183333f73707c426a112253
+Description: U-Boot for Sparrow Hawk
+
+Package: sparrow-hawk-udev
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 15
+Depends: sparrow-hawk-mkfit
+Homepage: https://github.com/rcar-community/meta-sparrow-hawk
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-udev/sparrow-hawk-udev_1.0.0-1_all.deb
+Size: 1480
+SHA256: a0dbeaa5d488b5fc93a5f31e51b47ba8a7215be8180dc2b91d1086342fdf5942
+SHA1: 79aff0d6ac1b1fa82c68c2b2076d433a1b60908f
+MD5sum: 539c1012046b3b6a3a87e20b8d8d7a96
+Description: udev rules
+
+Package: sparrow-hawk-utils
+Version: 1.0.0-2
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 15
+Depends: parted, e2fsprogs
+Homepage: https://github.com/rcar-community/meta-sparrow-hawk
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-utils/sparrow-hawk-utils_1.0.0-2_all.deb
+Size: 3104
+SHA256: 34814f0df8a88f0ce58cc73a11f4bad00c9a6d666601159e7601b3cd4fd651f4
+SHA1: 142b3ac84a564273d7b33d8cf262ad32655d2813
+MD5sum: 70a9894ca9926552417831955c935ba7
+Description: Utilities/Helper files for Sparrow Hawk
+
+Package: sparrow-hawk-watchdog-config
+Version: 1.0.0-1
+Architecture: all
+Maintainer: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
+Installed-Size: 17
+Depends: busybox, systemd
+Homepage: https://github.com/rcar-community/meta-sparrow-hawk
+Priority: optional
+Section: misc
+Filename: pool/main/s/sparrow-hawk-watchdog-config/sparrow-hawk-watchdog-config_1.0.0-1_all.deb
+Size: 2608
+SHA256: b484116a8ea733d7e1ae7193bca56e1ffb71d4bce1c4235fc74740f2ac3320c5
+SHA1: e2f523ca73265eed64785e91325876d014e2e1d3
+MD5sum: bfde9ebf20ef9f81041f160550781434
+Description: RWDT watchdog configuration for Sparrow Hawk
+ Provide rwdt-watchdog.service that allows the RWDT reset of R-Car V4H
+ in the RST block and enables the systemd runtime watchdog.
+ .
+ The service is disabled by default. Run
+ 'systemctl enable --now rwdt-watchdog.service' to enable it.
+

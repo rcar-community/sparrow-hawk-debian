@@ -1,0 +1,25 @@
+Codename: trixie
+Date: Fri, 04 Dec 2026 07:43:30 UTC
+Architectures: arm64 amd64
+Components: main
+MD5Sum:
+ 75d06ec18489eb43643e4158f297c73c 13130 main/binary-arm64/Packages
+ ab481309ee10416b09b7213cab872549 4064 main/binary-arm64/Packages.gz
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004 36 main/binary-arm64/Release
+ aa7bbf6d0b234eae1f966f4f51ef555b 11005 main/binary-amd64/Packages
+ 4ceb6230a7259fc8e456a00278b001f3 3446 main/binary-amd64/Packages.gz
+ 063287201b2354699acfe229a752201d 36 main/binary-amd64/Release
+SHA1:
+ 1d2393ec740955333fbd035612186c4ceb133279 13130 main/binary-arm64/Packages
+ 15e7a5fba156323ddd5cdb9aaa0febfb6adc54df 4064 main/binary-arm64/Packages.gz
+ 26519fde445e683e74519b33601c3901c8a45e3b 36 main/binary-arm64/Release
+ 10be5b19c3626821c7cc2b1c3e93fcdf2c200fb4 11005 main/binary-amd64/Packages
+ bb8cd5bee8ffe5b8fe92b87ab3337aaacf412925 3446 main/binary-amd64/Packages.gz
+ f9082edea14092794f38390390e06abf8a922f7d 36 main/binary-amd64/Release
+SHA256:
+ 23d0f60e7799c27c87685292c599e2b18f87fae53154a43d889ffdaa2353295d 13130 main/binary-arm64/Packages
+ 98d9c17b2231dfbdab75d3bbc266900878aa39b5c4d892e667f085051624ba89 4064 main/binary-arm64/Packages.gz
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf 36 main/binary-arm64/Release
+ eba1707afc3f10a7d4ffdb967c44fb1bf38b78a213bfdef15dea6ee3dbaca335 11005 main/binary-amd64/Packages
+ 211d0e06a561ab28f56f3882d66ed676dd0c5ea852ec4711818e8c38737591e4 3446 main/binary-amd64/Packages.gz
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8 36 main/binary-amd64/Release

@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: bookworm
+Date: Fri, 04 Dec 2026 07:43:29 UTC
+Architectures: arm64 amd64
+Components: main
+MD5Sum:
+ dfb901d0e1b0193b4eb51e7b043f9fbf 13130 main/binary-arm64/Packages
+ 387f75f4b1b9e546e4ff422e3e2ffdde 4068 main/binary-arm64/Packages.gz
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004 36 main/binary-arm64/Release
+ e9dfa4203b0de6e43bb0b4e271cf6d2a 11005 main/binary-amd64/Packages
+ eb4d027d4406a07f56c624c5c5e354bc 3449 main/binary-amd64/Packages.gz
+ 063287201b2354699acfe229a752201d 36 main/binary-amd64/Release
+SHA1:
+ c4dfdd08c432ada9bbd03da77d21314ec4a33fea 13130 main/binary-arm64/Packages
+ 0f41310a1094a93ed6cb2008ed0f90fa2a309cd8 4068 main/binary-arm64/Packages.gz
+ 26519fde445e683e74519b33601c3901c8a45e3b 36 main/binary-arm64/Release
+ 065cf37c4e8be3622002ce08e5948571bf0e30ac 11005 main/binary-amd64/Packages
+ 5e8b7c62700f2bacaf796e86b6cd828c4cf1fdfb 3449 main/binary-amd64/Packages.gz
+ f9082edea14092794f38390390e06abf8a922f7d 36 main/binary-amd64/Release
+SHA256:
+ e68dc2a76bf3fd8e85acd11ab5b14b6ddaab39c2b56d369593d86c52d6e8462f 13130 main/binary-arm64/Packages
+ 098574dc5474f57a62fa747929fb98fc3345391bfc9866cdaa4711ab40e1df1a 4068 main/binary-arm64/Packages.gz
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf 36 main/binary-arm64/Release
+ be6f23f666a9b39f17d7b08908e688531d57c24b04a36462cd995c13257b8734 11005 main/binary-amd64/Packages
+ c824230f713d54974b5c6c26e659cf9e40d63070218ee31c70b260e43b6de9d1 3449 main/binary-amd64/Packages.gz
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8 36 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEECbeB2gTo6eNBunTYv0NaWF1OGQQFAmsSbyEACgkQv0NaWF1O
+GQRevAwA0b9A4ewUSNMz1yjCYLjUPch5x1c7I/3wo703B7APaR3rsH6X8ca2RxsC
+HqMT/4d4mpUdwKYE6vXcdgl5rZ8xv3f3pAc2z0RRGem0GcOf4KWB/+BQuC/ZTnfx
+lujwYWaRKDw8REnN/PRkx8VTLyVkovdM/vH6uOqAhMcXV0JVuPtcPwS4fP3ky+Y6
+9vWuj3wnOWLEaaHEvNZqYNhOWxiUh18zboH0pVYWiBxZi2wz7f2A735IT5Moc9RC
+jZy5+GRAXvKXoHbDQfoHnlSNYxMSZ6qJnVe/Vqfl0ryQG03lwLlmyxuQMS/L2voH
+DWb8n10D5JGArBgxeyagx+rvsZ7BNYKXq5GsZBi4JDrBZy0aw5a13hcrdYoiZ3E2
+4BtuOP9swRT24y+HAJHFPzt44hyH866WLKDOWMDtPwRDKGNkXzxHxARjv/ANLb+8
+OHjnwNnevnbrDElste92lZ3bdvaVwMmRwV6U2KhW5DMm/IBbi77hvn8RA5Vj1daK
+b8rP2/2c
+=3r5h
+-----END PGP SIGNATURE-----
