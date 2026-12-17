@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: bookworm
+Date: Thu, 17 Dec 2026 09:32:08 UTC
+Architectures: arm64 amd64
+Components: main
+MD5Sum:
+ e3cc74a655b85f9467bbcffdd360bf66 13130 main/binary-arm64/Packages
+ ec93f0a52b64167012c8203d690d72bd 4067 main/binary-arm64/Packages.gz
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004 36 main/binary-arm64/Release
+ 34544b1230bb4093e47889224471f8d0 11005 main/binary-amd64/Packages
+ 8cbddc0f74ce6db703d0f61f607d465c 3450 main/binary-amd64/Packages.gz
+ 063287201b2354699acfe229a752201d 36 main/binary-amd64/Release
+SHA1:
+ ddaa4f85e6496c5dea425ffa9758fdfd0384267a 13130 main/binary-arm64/Packages
+ 9b9e4e4b839a8ed6ee8d29343a4bf105933b055e 4067 main/binary-arm64/Packages.gz
+ 26519fde445e683e74519b33601c3901c8a45e3b 36 main/binary-arm64/Release
+ c79f7d37d497897afa34b01b1a3186b0a3a7ab10 11005 main/binary-amd64/Packages
+ 05fecc73803cd6c8c7369a06897aad1e567e17d3 3450 main/binary-amd64/Packages.gz
+ f9082edea14092794f38390390e06abf8a922f7d 36 main/binary-amd64/Release
+SHA256:
+ 8e481251c458d54a1150aeb05645fc1637fbb8fdc7d10df5741bb7a77a64aefc 13130 main/binary-arm64/Packages
+ 10a4eba84cc3f178951056a86e9a237494eaafea2e05febba8af1c819905b69c 4067 main/binary-arm64/Packages.gz
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf 36 main/binary-arm64/Release
+ 6b35db891835470685c5b035e55317cb56496e1a91892dc637ba835c82736148 11005 main/binary-amd64/Packages
+ 4ffd5a2b6650443dd134b5106d98942cb64b9f314942f206800deef36d496bc1 3450 main/binary-amd64/Packages.gz
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8 36 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEECbeB2gTo6eNBunTYv0NaWF1OGQQFAmsjrBgACgkQv0NaWF1O
+GQSryQwAje4t2omyqeQEaYCzUdmQnNNKXFuTE2AoAEzCkXw69HlHZXZqA00+61OV
+q545jcIS/A+VMqUu/LDlOhqfi9FpDkJePm9V5/gy/24HeyQKfps7bW26bVHcW2PD
+z+cM9jk1XUiz0YK++WLC+eW0eP8EouBCYOJCXDqFsW0QTE2fsEPNkSo6slYlD4k2
+ReQ9uDY8+YLR01Z5s9Px6e1UQapKdSIoUqpd7/HGL96Z0FpvWRAaIzZQqvOt3REO
+CSe77riaua24G0qObBb6W8ca0GoTkiYWRYKcT44g4maCSrzcnpGyOliVxi0NICQr
+09Abc2HuHPvoCIkVbespuWiutkCN9GCgn1x9WbJh1kFcC9cdIgVIOqHv3A2D7lXI
+gXlBaVzxnh63ThPSXxbb3n73Qd0Fied3/jzPymFD7rDojQ7U6KsE4tcWhmiV56/h
+/pFXHibEJJnNtUDyb+jbJMwN42+v9eFH4QS2On8gyLBK8+bu/rSJBT5HWHIblRew
+tjpMiFmU
+=CVB9
+-----END PGP SIGNATURE-----

@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: trixie
+Date: Thu, 17 Dec 2026 09:32:09 UTC
+Architectures: arm64 amd64
+Components: main
+MD5Sum:
+ 846d6d64e94de613786887fffd86e533 13130 main/binary-arm64/Packages
+ dbba8cfe507ae7441f02eca2ef901787 4063 main/binary-arm64/Packages.gz
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004 36 main/binary-arm64/Release
+ 84506b942fc1f55aa9d06d1725ab1156 11005 main/binary-amd64/Packages
+ 84791111f69987a9e82a8cba28686988 3445 main/binary-amd64/Packages.gz
+ 063287201b2354699acfe229a752201d 36 main/binary-amd64/Release
+SHA1:
+ f16d0fe312c49a7a192d41a5d4f74df4a21c4c66 13130 main/binary-arm64/Packages
+ 7baa6f13d7c1a009fdf96cf2421b4365b5e55985 4063 main/binary-arm64/Packages.gz
+ 26519fde445e683e74519b33601c3901c8a45e3b 36 main/binary-arm64/Release
+ ded44b1152ea2c37b7e2b60196bccaec28129365 11005 main/binary-amd64/Packages
+ 8f8ae00986f707061eb2fe8105979a2066676b29 3445 main/binary-amd64/Packages.gz
+ f9082edea14092794f38390390e06abf8a922f7d 36 main/binary-amd64/Release
+SHA256:
+ 4bb43c5c0c118bd3cc1f28e54ed2e4b163b55b98089c86be9c61091f182228e4 13130 main/binary-arm64/Packages
+ 43fdbc26c32f1542499f71a6e742ee9792fa70b8cb184270fd5d2a1618662d8b 4063 main/binary-arm64/Packages.gz
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf 36 main/binary-arm64/Release
+ 5dbb9d1351e12fba019f8e1275882b031fdf70de0898589e95c0550619acfd6f 11005 main/binary-amd64/Packages
+ 5638e9cbbf9b242133e952646f762132f1acb2f3253260335d507e95aa638790 3445 main/binary-amd64/Packages.gz
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8 36 main/binary-amd64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEECbeB2gTo6eNBunTYv0NaWF1OGQQFAmsjrBkACgkQv0NaWF1O
+GQTYnwv9EVaOCBbMt522HGKvJy0wWMGJzZtJrtBmS0QwJKpwkrfIknyPllHJyM3m
+6R2nES8UnV2QZIWG9KnxxRmIpIH2/SW4PFEU30i4FmcVtzREilh3bc9wfsLOQ+6z
+/dPKaGZgz14w+4OWfpRB2vbdhgEFcFJmtjtQt0iBNIeXUGRHE620Lr0HtNO3ipYm
+J8RmgfSHl9B0Fq+22a0XMpq+8q+ao6TWx0Ohg8j0WfP9ck3noFfWVfDIRSwsVGHy
+sS20QxhlxJEbtz7zXw+TEQk/AwmZAzYTknP4FcZvAz+JJCgANJemYvfJybZCmGd/
+ZbsaR9fji6HOjA7xfnohL1FM17ZmqQ2wdR8pK1CdxlYmKQOK3lz0W6Ou6Yqnd3Xs
+WDNwf29YiuTYgJYS+WUv5EQDOlCeDOO3fgiP56ut4J28/mHdACr68E6MqGIION1O
+QfuODXjOhe/JQwdg3q8q0ZSJHYWULD5M94ghuKth3qrMXRsJRDMXky05E5QtuACU
+o8PYFbJa
+=fxHt
+-----END PGP SIGNATURE-----
