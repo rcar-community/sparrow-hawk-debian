@@ -40,3 +40,5 @@ uio/0018-arm64-dts-renesas-sparrow-hawk-Add-overlay-to-extend-.patch
 0017-arm64-dts-renesas-sparrow-hawk-Add-overlay-for-RPi-Touch-Display-2-10in.patch
 0018-drm-rcar-du-dsi-Implement-DSI-command-TX-using-AXI-memory-access.patch
 0019-regulator-rpi-panel-v2-Cache-the-MCU-registers.patch
+0020-media-i2c-dw9807-vcm-Add-vdd-regulator-support.patch
+0021-arm64-dts-renesas-sparrow-hawk-Add-VCM-to-IMX708-cam.patch
