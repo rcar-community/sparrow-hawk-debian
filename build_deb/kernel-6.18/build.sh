@@ -2,6 +2,10 @@
 
 SCRIPT_DIR=$(cd `dirname $0` && pwd)
 RAW_VERSION=${1:-6.18.68-2026-12-15}
+# Debian revision of the kernel package. Increase it when the patches or the
+# config are changed without updating the kernel version, otherwise apt does
+# not treat the package as upgradable.
+REVISION=${2:-2}
 BRANCH=renesas-lts/v${RAW_VERSION}-sparrow-hawk
 VERSION=$(echo $RAW_VERSION | cut -d'-' -f1)
 PKG=sparrow-hawk-kernel-6.18
@@ -41,7 +45,7 @@ export CROSS_COMPILE=aarch64-linux-gnu-
 export DEFCONFIG_NAME=${1:-sparrow_hawk_defconfig}
 
 make -j$(nproc) ${DEFCONFIG_NAME}
-make -j$(nproc) bindeb-pkg DPKG_FLAGS=-d
+make -j$(nproc) bindeb-pkg DPKG_FLAGS=-d KDEB_PKGVERSION=${VERSION}-${REVISION}
 EOS
 
 # Cleanup previous build artifacts
