@@ -32,3 +32,11 @@ uio/0018-arm64-dts-renesas-sparrow-hawk-Add-overlay-to-extend-.patch
 0009-media-rcar-isp-ispcore-Add-NV12M-support.patch
 0010-media-i2c-Add-IMX477-driver.patch
 0011-arm64-dts-renesas-sparrow-hawk-Add-IMX477-camera-overlays.patch
+0012-arm64-dts-renesas-sparrow-hawk-Add-gpio-line-names-f.patch
+0013-drm-panel-ilitek-ili9882t-Make-enable-GPIO-optional.patch
+0014-drm-panel-ilitek-ili9882t-Set-prepare_prev_first.patch
+0015-drm-panel-ilitek-ili9882t-Add-support-for-Ilitek-IL79600A-based-panels.patch
+0016-input-touch-Add-a-driver-for-the-Ilitek-V3-touch-controllers.patch
+0017-arm64-dts-renesas-sparrow-hawk-Add-overlay-for-RPi-Touch-Display-2-10in.patch
+0018-drm-rcar-du-dsi-Implement-DSI-command-TX-using-AXI-memory-access.patch
+0019-regulator-rpi-panel-v2-Cache-the-MCU-registers.patch
