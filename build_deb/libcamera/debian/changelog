@@ -1,3 +1,13 @@
+sparrow-hawk-libcamera (0.8.0-1) UNRELEASED; urgency=medium
+
+  * Update to upstream 8b48f90 (v0.8.0-73), which includes the R-Car Gen4
+    pipeline and the RPP-X1 IPA
+  * Sync patches with meta-sparrow-hawk (imx219/imx708 tuning, controls
+    passed to start(), manual lens control, IMX708 lens position map)
+  * Keep the imx477 black level and tuning file patches (WIP)
+
+ -- Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>  Thu, 17 Dec 2026 18:00:00 +0900
+
 sparrow-hawk-libcamera (0.7.2-3) UNRELEASED; urgency=medium
 
   * Initial release for Sparrow Hawk

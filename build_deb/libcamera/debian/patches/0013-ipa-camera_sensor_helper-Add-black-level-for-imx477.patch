@@ -1,5 +1,5 @@
 From: Yuya Hamamachi <yuya.hamamachi.sx@renesas.com>
-Subject: [PATCH 39/39] ipa: camera_sensor_helper: Add black level for imx477
+Subject: [PATCH] ipa: camera_sensor_helper: Add black level for imx477
 
 The RPP-X1 BlackLevelCorrection algorithm requires the camera sensor
 helper to provide the black level, and fails to initialize otherwise,
@@ -12,14 +12,14 @@ Upstream-Status: Pending
 
 ---
 diff --git a/src/ipa/libipa/camera_sensor_helper.cpp b/src/ipa/libipa/camera_sensor_helper.cpp
-index 3e13a84..8f0cc8a 100644
+index c5c8a447..bdd528ae 100644
 --- a/src/ipa/libipa/camera_sensor_helper.cpp
 +++ b/src/ipa/libipa/camera_sensor_helper.cpp
-@@ -702,6 +702,7 @@ public:
+@@ -698,6 +698,7 @@ public:
  	{
  		gain_ = AnalogueGainLinear{ 0, 1024, -1, 1024 };
  		exposureMargin_ = 22;
 +		blackLevel_ = 4096;
  	}
  };
- REGISTER_CAMERA_SENSOR_HELPER("imx477", CameraSensorHelperImx477)
+ REGISTER_CAMERA_SENSOR_HELPER(CameraSensorHelperImx477, "imx477")

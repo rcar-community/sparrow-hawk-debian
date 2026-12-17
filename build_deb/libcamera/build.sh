@@ -1,9 +1,9 @@
 #!/bin/bash -e
 
 SCRIPT_DIR=$(cd `dirname $0` && pwd)
-COMMIT=0f0450158f4eaa37de633520822a9c4a1c25c5ea
+COMMIT=8b48f906ecdd66c3e00b24394856163a17320510
 PKG=sparrow-hawk-libcamera
-VERSION=$(grep $PKG debian/changelog | sed -e 's/.*(//' -e 's/-.*).*//')
+VERSION=$(grep $PKG debian/changelog | head -n1 | sed -e 's/.*(//' -e 's/-.*).*//')
 DEBIAN_VER=""
 # Check version and codename
 while [[ $# -gt 0 ]]; do
